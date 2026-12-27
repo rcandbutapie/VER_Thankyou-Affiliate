@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #1f1f1f;
+  font-family: "Manrope", sans-serif;
+}
+
+/* OUTER GLASS CONTAINER */
+.page-wrap {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 28px;
+  padding: 42px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 2.6rem;
+  text-align: center;
+  margin-bottom: 8px;
+  color: #2b2b2b;
+  font-weight: 900;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* PURPLE GLASS IMPORTANT BLOCK */
+.highlight {
+  background: linear-gradient(
+    135deg,
+    rgba(150, 110, 255, 0.25),
+    rgba(110, 70, 230, 0.25)
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 22px;
+  padding: 26px;
+  margin-bottom: 36px;
+  border: 1px solid rgba(130, 90, 255, 0.35);
+}
+
+.highlight h2 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+  color: #3a256f;
+}
+
+.section {
+  margin-bottom: 34px;
+}
+
+.section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+  color: #2e2e2e;
+}
+
+.step {
+  margin-bottom: 20px;
+  margin-top: 0.75rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* CTA BUTTON */
+.btn-wrapper {
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 15px 28px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8f5cff, #5a2dff);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 14px 30px rgba(90, 45, 255, 0.35);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 42px rgba(90, 45, 255, 0.5);
+}
+
+.help-box {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  color: #444;
+}
+
+.help-box p {
+  margin-bottom: 1rem;
+}
+
+.final-note {
+  margin-top: 34px;
+  line-height: 1.75;
+  color: #444;
+}
+
+.final-note p {
+  margin-top: 1rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 36px;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .page-wrap {
+    padding: 28px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
